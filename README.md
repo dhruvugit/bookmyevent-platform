@@ -1,0 +1,1 @@
+This is a mono-repo which contains the code for bookmyevent-platform. I will add more details related to architecture and work flow here. 
